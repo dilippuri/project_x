@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2000 1250" role="img" aria-labelledby="t">
-  <title id="t">Aviator Light on a minimal workspace desk next to a monitor and plant</title>
+  <title id="t">Aviator Light mounted on the wall above a minimal workspace with a monitor and plant</title>
   <defs>
     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#17181b"/>
@@ -9,54 +9,59 @@
       <stop offset="0" stop-color="#2a241d"/>
       <stop offset="1" stop-color="#121010"/>
     </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5a5c63"/>
-      <stop offset="1" stop-color="#18191c"/>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4c6cb"/>
+      <stop offset="0.4" stop-color="#7d7f86"/>
+      <stop offset="1" stop-color="#2e2f34"/>
     </linearGradient>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.45"/>
+    <radialGradient id="shade" cx="0.35" cy="0.3" r="0.8">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.2"/>
+      <stop offset="0.6" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.3"/>
+    </radialGradient>
+    <linearGradient id="down" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="up" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.22"/>
       <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
     </linearGradient>
     <radialGradient id="pool" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.45"/>
+      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.4"/>
       <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="wallglow" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.12"/>
-      <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
-    </radialGradient>
-    <filter id="soft"><feGaussianBlur stdDeviation="20"/></filter>
+    <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
+    <filter id="sh" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter>
   </defs>
   <rect width="2000" height="1250" fill="url(#wall)"/>
-  <ellipse cx="900" cy="560" rx="700" ry="380" fill="url(#wallglow)"/>
+  <polygon points="700,190 1300,190 1420,0 580,0" fill="url(#up)" filter="url(#soft)"/>
+  <polygon points="690,222 1310,222 1620,880 380,880" fill="url(#down)" filter="url(#soft)"/>
   <rect y="880" width="2000" height="370" fill="url(#desk)"/>
   <rect y="880" width="2000" height="4" fill="#ffffff" opacity="0.05"/>
+  <ellipse cx="1000" cy="905" rx="640" ry="60" fill="url(#pool)"/>
   <!-- monitor -->
-  <rect x="980" y="330" width="760" height="440" rx="14" fill="#0b0c0d" stroke="#2c2d32" stroke-width="4"/>
-  <rect x="1000" y="350" width="720" height="400" rx="6" fill="#16181c"/>
-  <rect x="1040" y="400" width="300" height="20" rx="4" fill="#2c2d32"/>
-  <rect x="1040" y="440" width="520" height="12" rx="4" fill="#232429"/>
-  <rect x="1040" y="466" width="460" height="12" rx="4" fill="#232429"/>
-  <rect x="1040" y="520" width="300" height="180" rx="8" fill="#1f2024"/>
-  <rect x="1370" y="520" width="300" height="180" rx="8" fill="#1f2024"/>
-  <rect x="1330" y="770" width="60" height="100" fill="#26272c"/>
-  <rect x="1240" y="866" width="240" height="14" rx="6" fill="#2c2d32"/>
-  <!-- keyboard -->
-  <rect x="1120" y="930" width="480" height="40" rx="10" fill="#2a2b30"/>
+  <rect x="700" y="520" width="600" height="300" rx="12" fill="#0b0c0d" stroke="#2c2d32" stroke-width="4"/>
+  <rect x="716" y="536" width="568" height="268" rx="5" fill="#16181c"/>
+  <rect x="750" y="570" width="240" height="16" rx="4" fill="#2c2d32"/>
+  <rect x="750" y="602" width="420" height="10" rx="4" fill="#232429"/>
+  <rect x="750" y="624" width="360" height="10" rx="4" fill="#232429"/>
+  <rect x="750" y="660" width="230" height="120" rx="8" fill="#1f2024"/>
+  <rect x="1010" y="660" width="240" height="120" rx="8" fill="#1f2024"/>
+  <rect x="975" y="820" width="50" height="50" fill="#26272c"/>
+  <rect x="900" y="866" width="200" height="14" rx="6" fill="#2c2d32"/>
+  <rect x="790" y="930" width="420" height="34" rx="10" fill="#2a2b30"/>
+  <rect x="420" y="868" width="240" height="14" rx="3" fill="#e9e2d6" opacity="0.75"/>
   <!-- plant -->
-  <path d="M1850 880h-120l14-150h92z" fill="#2c2d32"/>
-  <path d="M1790 730c-30-80-90-120-140-130 40 40 60 90 70 130zM1790 730c10-100 60-160 110-180-30 50-50 110-60 180zM1790 730c-10-120-10-200 0-260 20 60 30 140 20 260z" fill="#3e4a3c"/>
-  <!-- lamp -->
-  <polygon points="520,380 900,420 1080,880 380,880" fill="url(#beam)" filter="url(#soft)"/>
-  <ellipse cx="730" cy="900" rx="460" ry="60" fill="url(#pool)"/>
-  <rect x="620" y="880" width="300" height="18" rx="4" fill="#e9e2d6" opacity="0.8"/>
-  <rect x="640" y="870" width="260" height="12" rx="3" fill="#f5f0e6" opacity="0.85"/>
-  <ellipse cx="300" cy="886" rx="120" ry="14" fill="#000" opacity="0.5"/>
-  <ellipse cx="300" cy="876" rx="110" ry="13" fill="url(#metal)"/>
-  <path d="M300 872C292 680 360 450 540 365" fill="none" stroke="url(#metal)" stroke-width="10" stroke-linecap="round"/>
-  <circle cx="540" cy="365" r="10" fill="#2c2d32" stroke="#5a5c63" stroke-width="2"/>
-  <g transform="rotate(6 540 365)">
-    <rect x="505" y="352" width="400" height="26" rx="13" fill="url(#metal)"/>
-    <rect x="522" y="374" width="368" height="5" rx="2.5" fill="#ffe2b8"/>
+  <path d="M1740 880h-120l14-150h92z" fill="#2c2d32"/>
+  <path d="M1680 730c-30-80-90-120-140-130 40 40 60 90 70 130zM1680 730c10-100 60-160 110-180-30 50-50 110-60 180zM1680 730c-10-120-10-200 0-260 20 60 30 140 20 260z" fill="#3e4a3c"/>
+  <!-- wall light -->
+  <g transform="translate(1000 206) scale(0.85)">
+    <circle cx="5" cy="14" r="92" fill="#000" opacity="0.45" filter="url(#sh)"/>
+    <circle r="90" fill="#8f9e8b"/>
+    <circle r="90" fill="url(#shade)"/>
+    <rect x="-380" y="-16" width="760" height="32" rx="16" fill="url(#bar)"/>
+    <rect x="-372" y="-16" width="744" height="2" rx="1" fill="#ffffff" opacity="0.22"/>
+    <rect x="-360" y="13" width="720" height="5" rx="2.5" fill="#ffe2b8"/>
   </g>
 </svg>

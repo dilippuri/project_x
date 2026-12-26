@@ -1,25 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
   <defs>
-    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c4c6cb"/>
+      <stop offset="0.4" stop-color="#7d7f86"/>
+      <stop offset="1" stop-color="#2e2f34"/>
     </linearGradient>
-    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#5a5c63"/>
-      <stop offset="1" stop-color="#18191c"/>
+    <linearGradient id="down" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd7a0" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#ffd7a0" stop-opacity="0"/>
     </linearGradient>
     <filter id="soft"><feGaussianBlur stdDeviation="14"/></filter>
   </defs>
   <rect width="1200" height="630" fill="#0e0f11"/>
-  <rect y="560" width="1200" height="70" fill="#141518"/>
+  <polygon points="700,236 1120,236 1240,760 580,760" fill="url(#down)" filter="url(#soft)"/>
+  <g transform="translate(910 220) scale(0.56)">
+    <circle r="90" fill="#2f3035" stroke="#55565c" stroke-width="2"/>
+    <rect x="-380" y="-16" width="760" height="32" rx="16" fill="url(#bar)"/>
+    <rect x="-360" y="13" width="720" height="5" rx="2.5" fill="#ffe2b8"/>
+  </g>
+  <g transform="translate(700 470)">
+    <circle cx="0" r="16" fill="#2f3035" stroke="#55565c"/>
+    <circle cx="48" r="16" fill="#e8e6e1"/>
+    <circle cx="96" r="16" fill="#cbb79a"/>
+    <circle cx="144" r="16" fill="#8f9e8b"/>
+    <circle cx="192" r="16" fill="#b8674a"/>
+    <circle cx="240" r="16" fill="#26344d" stroke="#55565c"/>
+  </g>
   <text x="80" y="250" fill="#a0a1a8" font-size="22" letter-spacing="5">ABCD LTD</text>
   <text x="80" y="330" fill="#ececee" font-size="76" font-weight="600" letter-spacing="-2">Aviator Light</text>
-  <text x="80" y="385" fill="#a0a1a8" font-size="28">Wi-Fi dimmable light for the smart workspace</text>
-  <polygon points="830,200 1120,230 1200,560 740,560" fill="url(#beam)" filter="url(#soft)"/>
-  <ellipse cx="760" cy="560" rx="80" ry="10" fill="url(#metal)"/>
-  <path d="M760 556C754 420 790 260 840 200" fill="none" stroke="url(#metal)" stroke-width="8" stroke-linecap="round"/>
-  <g transform="rotate(6 840 200)">
-    <rect x="812" y="190" width="320" height="20" rx="10" fill="url(#metal)"/>
-    <rect x="826" y="207" width="292" height="4" rx="2" fill="#ffe2b8"/>
-  </g>
+  <text x="80" y="385" fill="#a0a1a8" font-size="28">Wi-Fi dimmable wall light</text>
+  <text x="80" y="425" fill="#a0a1a8" font-size="28">for the smart workspace</text>
 </svg>

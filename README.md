@@ -7,8 +7,8 @@ JavaScript file: no build step, no framework, no cookies, no third-party request
 
 | File           | Purpose                                                  |
 | -------------- | -------------------------------------------------------- |
-| `index.html`   | Home: hero, features, interactive demo, pricing, demo form |
-| `product.html` | Gallery, highlights, full specifications, FAQ            |
+| `index.html`   | Home: hero, features, colour picker, interactive demo, installation steps, pricing, demo form |
+| `product.html` | Gallery, highlights, finishes, installation details, full specifications, FAQ |
 | `about.html`   | Company story, principles, contact details               |
 | `privacy.html` | Privacy policy                                           |
 | `terms.html`   | Terms of use                                             |
@@ -35,9 +35,10 @@ Search the project for each value and replace it everywhere (VS Code: Ctrl+Shift
 
 Also review:
 
-- **Specifications** (`product.html#specs`) and the stats on `index.html` are realistic
-  placeholders (lumens, CRI, dimensions, warranty). Confirm every figure with engineering.
-  Do not claim voice-assistant compatibility or certifications until they are approved.
+- **Specifications** (`product.html#specs`), the stats on `index.html` and the installation
+  details (projection, mounting height, plug-in vs hard-wired, box contents) are realistic
+  placeholders. Confirm every figure with engineering. Do not claim voice-assistant
+  compatibility or certifications until they are approved.
 - **Privacy policy and terms** are a starting template. Have them reviewed by a lawyer.
 - **Images** in `assets/img/` are vector illustrations. Replace with real product photos
   (see below).
@@ -49,10 +50,11 @@ Keep the same file names and you won't need to touch the HTML, or update the `sr
 
 | File                      | Shown as                   | Recommended photo        |
 | ------------------------- | -------------------------- | ------------------------ |
-| `aviator-hero.svg`        | Home hero, gallery         | 2400 x 1500, dark backdrop |
-| `aviator-workspace.svg`   | Lifestyle shot             | 2400 x 1500              |
+| `aviator-hero.svg`        | Home hero, gallery         | 2400 x 1500, light on a dark wall |
+| `aviator-workspace.svg`   | Lifestyle shot above a desk | 2400 x 1500             |
+| `aviator-profile.svg`     | Side view, installation    | 2400 x 1800, or a mounting diagram |
 | `aviator-app.svg`         | App screenshot / mock      | 2400 x 1800              |
-| `aviator-detail.svg`      | Close-up of touch dimmer   | 2400 x 1800              |
+| `aviator-detail.svg`      | Close-up of base and touch dimmer | 2400 x 1800       |
 | `og-image.png`            | Link preview (WhatsApp, LinkedIn) | exactly 1200 x 630 |
 | `logo.svg`, `icon-512.png`| Logo, favicon, app icon    | SVG and 512 x 512 PNG    |
 
@@ -60,8 +62,29 @@ For photos, export **WebP or AVIF at ~2400px wide, under 300 KB** (e.g. with
 [Squoosh](https://squoosh.app)). Photograph on a dark grey background so the images blend
 into the page.
 
-The interactive lamp in the "Try it" section on `index.html` is inline SVG driven by
-`assets/js/main.js`; leave it as is or restyle it.
+The fixture in the "Colours" and "Try it" sections is inline SVG driven by
+`assets/js/main.js`, so it recolours live; leave it as is or restyle it.
+
+## Base colours
+
+The six finishes are defined in three places; keep them in step when you add, rename or
+recolour one:
+
+1. `assets/css/main.css`: the `.sw-*` swatch classes.
+2. The swatch buttons (`data-finish`, `data-color`, `aria-label`) in the Colours section of
+   `index.html` and `product.html`.
+3. The "Preferred base colour" options in the demo form, and the "Base colours" row in the
+   specs.
+
+A chosen colour also pre-selects that option in the demo form, so it arrives in the
+WhatsApp message.
+
+## Installation guide
+
+The four steps are in the `#install` section of `index.html`, and the fuller version
+(plug-in vs hard-wired, mounting height) is in `product.html#installation`. A short
+installation video would strengthen this further: upload it to YouTube and link it from
+there, or add a self-hosted `<video>` and allow its source under `media-src` in the CSP.
 
 ## How enquiries work
 

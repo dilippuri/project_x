@@ -20,7 +20,7 @@
   <rect x="545" y="70" width="510" height="1060" rx="70" fill="#050506" stroke="#3a3b41" stroke-width="4"/>
   <rect x="565" y="90" width="470" height="1020" rx="54" fill="#111215"/>
   <rect x="735" y="108" width="130" height="30" rx="15" fill="#050506"/>
-  <text x="605" y="210" fill="#a0a1a8" font-size="20" letter-spacing="3">STUDY DESK</text>
+  <text x="605" y="210" fill="#a0a1a8" font-size="20" letter-spacing="3">OFFICE WALL</text>
   <text x="605" y="256" fill="#ececee" font-size="38" font-weight="600">Aviator</text>
   <circle cx="985" cy="240" r="8" fill="#4ade80"/>
   <circle cx="800" cy="480" r="150" fill="none" stroke="#232429" stroke-width="22"/>

@@ -108,6 +108,23 @@
     render();
   }
 
+  function initFinishes() {
+    var swatches = document.querySelectorAll("[data-finish]");
+    if (!swatches.length) return;
+    var nameOut = document.getElementById("finish-name");
+    var formSelect = document.getElementById("f-finish");
+
+    swatches.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var name = btn.getAttribute("data-finish");
+        swatches.forEach(function (s) { s.setAttribute("aria-pressed", String(s === btn)); });
+        root.style.setProperty("--base", btn.getAttribute("data-color"));
+        if (nameOut) nameOut.textContent = name;
+        if (formSelect) formSelect.value = name;
+      });
+    });
+  }
+
   function initDemoForm() {
     var form = document.getElementById("demo-form");
     if (!form) return;
@@ -122,7 +139,7 @@
 
       var lines = ["Hi, I'd like to book a demo of Aviator Light.", ""];
       [["Name", "name"], ["Company", "company"], ["Email", "email"], ["Phone", "phone"],
-       ["City", "city"], ["Interested in", "interest"], ["Message", "message"]].forEach(function (f) {
+       ["City", "city"], ["Interested in", "interest"], ["Base colour", "finish"], ["Message", "message"]].forEach(function (f) {
         if (v(f[1])) lines.push(f[0] + ": " + v(f[1]));
       });
 
@@ -140,6 +157,7 @@
     initNav();
     initReveal();
     initDemo();
+    initFinishes();
     initDemoForm();
   });
 })();
